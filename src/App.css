@@ -1,0 +1,51 @@
+.app {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Mobile-first container */
+.screen-container {
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100vh;
+  position: relative;
+  background: var(--white);
+  box-shadow: var(--shadow-xl);
+}
+
+.dark-mode .screen-container {
+  background: var(--dark-bg);
+}
+
+/* Smooth transitions between screens */
+.screen-enter {
+  opacity: 0;
+  transform: translateX(100%);
+}
+
+.screen-enter-active {
+  opacity: 1;
+  transform: translateX(0);
+  transition: all var(--transition-slow);
+}
+
+.screen-exit {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.screen-exit-active {
+  opacity: 0;
+  transform: translateX(-100%);
+  transition: all var(--transition-slow);
+}
+
+@media (min-width: 769px) {
+  .screen-container {
+    border-radius: var(--radius-xl);
+    margin-top: var(--spacing-xl);
+    margin-bottom: var(--spacing-xl);
+    min-height: calc(100vh - 4rem);
+  }
+}

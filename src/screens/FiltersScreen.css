@@ -1,0 +1,215 @@
+.filters-screen {
+    min-height: 100vh;
+    background: var(--gray-50);
+    display: flex;
+    flex-direction: column;
+}
+
+.dark-mode .filters-screen {
+    background: var(--dark-bg);
+}
+
+.filters-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--spacing-lg);
+    background: var(--white);
+    box-shadow: var(--shadow-sm);
+}
+
+.dark-mode .filters-header {
+    background: var(--dark-surface);
+    border-bottom: 1px solid var(--dark-border);
+}
+
+.filters-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--gray-900);
+    margin: 0;
+}
+
+.dark-mode .filters-title {
+    color: var(--white);
+}
+
+.text-btn {
+    background: none;
+    border: none;
+    color: var(--primary-pink);
+    font-weight: 600;
+    cursor: pointer;
+    padding: var(--spacing-sm);
+    transition: opacity var(--transition-base);
+}
+
+.text-btn:hover {
+    opacity: 0.8;
+}
+
+.filters-content {
+    flex: 1;
+    padding: var(--spacing-xl) var(--spacing-lg);
+    overflow-y: auto;
+}
+
+.filter-section {
+    margin-bottom: var(--spacing-2xl);
+}
+
+.filter-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-md);
+}
+
+.filter-title {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--gray-900);
+    margin: 0;
+}
+
+.dark-mode .filter-title {
+    color: var(--white);
+}
+
+.filter-value {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--primary-pink);
+}
+
+.range-slider-container {
+    position: relative;
+    height: 40px;
+}
+
+.range-slider {
+    width: 100%;
+    height: 6px;
+    border-radius: var(--radius-full);
+    background: var(--gray-200);
+    outline: none;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+.dark-mode .range-slider {
+    background: var(--dark-border);
+}
+
+.range-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--gradient-primary);
+    cursor: pointer;
+    box-shadow: var(--shadow-md);
+    transition: transform var(--transition-base);
+}
+
+.range-slider::-webkit-slider-thumb:hover {
+    transform: scale(1.2);
+}
+
+.range-slider::-moz-range-thumb {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--gradient-primary);
+    cursor: pointer;
+    border: none;
+    box-shadow: var(--shadow-md);
+    transition: transform var(--transition-base);
+}
+
+.range-slider::-moz-range-thumb:hover {
+    transform: scale(1.2);
+}
+
+.gender-options {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-md);
+}
+
+.gender-btn {
+    padding: var(--spacing-md);
+    background: var(--white);
+    border: 2px solid var(--gray-300);
+    border-radius: var(--radius-md);
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--gray-700);
+    cursor: pointer;
+    transition: all var(--transition-base);
+}
+
+.gender-btn:hover {
+    border-color: var(--primary-pink);
+}
+
+.gender-btn.active {
+    background: var(--gradient-primary);
+    border-color: var(--primary-pink);
+    color: var(--white);
+}
+
+.dark-mode .gender-btn {
+    background: var(--dark-card);
+    border-color: var(--dark-border);
+    color: var(--white);
+}
+
+.interests-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+}
+
+.interest-filter-btn {
+    padding: var(--spacing-sm) var(--spacing-lg);
+    background: var(--white);
+    border: 2px solid var(--gray-300);
+    border-radius: var(--radius-full);
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: var(--gray-700);
+    cursor: pointer;
+    transition: all var(--transition-base);
+}
+
+.interest-filter-btn:hover,
+.interest-filter-btn.active {
+    background: var(--gradient-card);
+    border-color: var(--primary-pink);
+    color: var(--primary-pink);
+}
+
+.dark-mode .interest-filter-btn {
+    background: var(--dark-card);
+    border-color: var(--dark-border);
+    color: var(--white);
+}
+
+.filters-footer {
+    padding: var(--spacing-lg);
+    background: var(--white);
+    border-top: 1px solid var(--gray-200);
+}
+
+.dark-mode .filters-footer {
+    background: var(--dark-surface);
+    border-top-color: var(--dark-border);
+}
+
+.apply-btn {
+    width: 100%;
+    padding: var(--spacing-lg);
+    font-size: 1.125rem;
+}
